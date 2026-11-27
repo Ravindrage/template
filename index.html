@@ -581,6 +581,46 @@ html {
   box-shadow: 0 0 0 3px rgba(217,119,6,.18);
 }
 
+/* SOFTWARE SECTION */
+
+#software {
+  border-top: 1px solid rgba(127,127,127,.2);
+}
+
+.sw-tiers {
+  list-style: none;
+  margin: 14px 0 6px;
+  padding: 0;
+}
+
+.sw-tiers li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(127,127,127,.25);
+  font-size: 14px;
+}
+
+.sw-tiers li span:last-child {
+  font-weight: 600;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.sw-market {
+  font-size: 13px;
+  opacity: .8;
+  margin: 14px 0 0;
+}
+
+.sw-note {
+  font-size: 13px;
+  opacity: .8;
+  margin-top: 24px;
+  max-width: 760px;
+}
+
 /* MOBILE */
 
 @media (max-width: 600px) {
@@ -643,6 +683,7 @@ html {
 
       <a href="portfolio.html">Portfolio</a>
       <a href="#offers">Pricing</a>
+      <a href="#software">Software</a>
       <a href="contact.html">Contact</a>
     </nav>
 
@@ -874,6 +915,106 @@ html {
       </div>
 
     </div>
+  </div>
+</section>
+
+<!-- SOFTWARE -->
+
+<section id="software">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div class="section-label">// SOFTWARE</div>
+      <h2>Software for schools, shops and online stores.</h2>
+      <p>Priced in line with similar software sold in India. Prices exclude GST. The final quote is confirmed in writing before any work begins.</p>
+    </div>
+
+    <div class="grid-3">
+
+      <div class="engage-card ticked">
+        <span class="badge">SETUP IN 3–7 DAYS</span>
+        <h3>School management software</h3>
+        <div class="price">From ₹15,000 / year</div>
+        <div class="price-meta">Per school, cloud-hosted</div>
+
+        <ul class="sw-tiers">
+          <li><span>Up to 200 students</span><span>₹15,000 / yr</span></li>
+          <li><span>201–500 students</span><span>₹30,000–₹60,000 / yr</span></li>
+          <li><span>500+ students</span><span>From ₹60,000 / yr</span></li>
+        </ul>
+
+        <ul>
+          <li>Admissions and student records</li>
+          <li>Daily attendance for students and staff</li>
+          <li>Fee collection, receipts and dues</li>
+          <li>Timetable, exams and report cards</li>
+          <li>Parent and teacher messaging</li>
+          <li>Data import and staff training included</li>
+        </ul>
+
+        <p class="sw-market">Similar software: ₹12,000–₹1,00,000 a year for small schools.</p>
+
+        <button type="button" class="btn btn-amber"
+          onclick="document.getElementById('m-project').value='Interested in: School management software';document.getElementById('leadModal').classList.add('visible')">
+          Get a school demo
+        </button>
+      </div>
+
+      <div class="engage-card ticked">
+        <span class="badge">4–8 WEEKS</span>
+        <h3>Online store + Flutter app</h3>
+        <div class="price">₹80,000 – ₹1,50,000</div>
+        <div class="price-meta">Fixed price · Android and iOS</div>
+
+        <ul>
+          <li>Responsive online store with admin panel</li>
+          <li>Flutter app for Android and iOS from one codebase</li>
+          <li>Products, cart, coupons and order tracking</li>
+          <li>UPI and card payments through Razorpay</li>
+          <li>GST invoices and push notifications</li>
+          <li>Help publishing on Play Store and App Store</li>
+        </ul>
+
+        <p class="sw-market">Similar builds: ₹1,00,000–₹3,00,000 on templates and ₹3,00,000–₹8,00,000 custom. Multi-vendor marketplaces are quoted separately. Play Store and App Store account fees are paid by you.</p>
+
+        <button type="button" class="btn btn-amber"
+          onclick="document.getElementById('m-project').value='Interested in: Online store with Flutter app';document.getElementById('leadModal').classList.add('visible')">
+          Get this quote
+        </button>
+      </div>
+
+      <div class="engage-card ticked">
+        <span class="badge">SETUP IN 1–2 DAYS</span>
+        <h3>POS billing with GST</h3>
+        <div class="price">₹9,999 one-time</div>
+        <div class="price-meta">Single counter, first-year support included</div>
+
+        <ul class="sw-tiers">
+          <li><span>Single counter</span><span>₹9,999 one-time</span></li>
+          <li><span>Multi-counter (up to 3)</span><span>₹19,999 one-time</span></li>
+          <li><span>Yearly plan, single counter</span><span>₹4,999 / yr</span></li>
+        </ul>
+
+        <ul>
+          <li>GST invoices with HSN codes, CGST, SGST and IGST</li>
+          <li>Barcode scanning and thermal receipt printing</li>
+          <li>Stock, purchase and supplier tracking</li>
+          <li>GSTR-1 and GSTR-3B ready reports</li>
+          <li>Customer dues, discounts and returns</li>
+        </ul>
+
+        <p class="sw-market">Similar software: ₹3,500–₹9,000 a year, or ₹12,000–₹20,000 one-time.</p>
+
+        <button type="button" class="btn btn-amber"
+          onclick="document.getElementById('m-project').value='Interested in: POS billing software with GST';document.getElementById('leadModal').classList.add('visible')">
+          Get a POS demo
+        </button>
+      </div>
+
+    </div>
+
+    <p class="sw-note">Hardware such as barcode scanners and receipt printers, SMS and WhatsApp message charges, and payment gateway fees are paid separately.</p>
+
   </div>
 </section>
 
