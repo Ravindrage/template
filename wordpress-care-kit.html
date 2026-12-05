@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The WordPress Care Kit — Maintenance checklists, trackers and report templates</title>
+<meta name="description" content="Practical WordPress maintenance checklists, editable tracking sheets, security and backup reviews, and client report templates. One toolkit for $12.">
+<meta property="og:title" content="The WordPress Care Kit — $12">
+<meta property="og:description" content="Checklists, trackers, security reviews and client report templates for WordPress website owners, freelancers and agencies.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--stage:#170F1F;--stage-2:#1F1529;--stage-3:#2A1D36;--house:#F7F1E6;--house-2:#EFE6D6;--brass:#D6A43C;--curtain:#8C2233;--mauve:#7A6B85;--cream:#F7F1E6;--cream-dim:#C9BDD1;--ink:#1A1220;--ink-soft:#5A4B64;--maxw:1140px;}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{animation-duration:.01ms !important;transition-duration:.01ms !important;}}
+body{margin:0;background:var(--house);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+a{color:inherit;}
+h1,h2,h3{margin:0;font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-0.02em;}
+p{margin:0;}
+::selection{background:var(--brass);color:var(--stage);}
+:focus-visible{outline:2.5px solid var(--brass);outline-offset:3px;border-radius:2px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+.narrow{max-width:760px;}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;font-weight:600;font-size:16px;padding:15px 28px;border-radius:999px;text-decoration:none;cursor:pointer;border:1.5px solid transparent;transition:background .18s,box-shadow .18s,color .18s,border-color .18s;}
+.btn-brass{background:var(--brass);color:#241705;}
+.btn-brass:hover{background:#E6B44C;box-shadow:0 0 28px -4px rgba(214,164,60,.55);}
+.btn-ghost{border-color:rgba(247,241,230,.35);color:var(--cream);}
+.btn-ghost:hover{border-color:var(--brass);color:var(--brass);}
+.btn-lg{padding:18px 36px;font-size:17px;}
+
+.topbar{position:sticky;top:0;z-index:60;background:rgba(23,15,31,.85);backdrop-filter:blur(10px);border-bottom:1px solid rgba(247,241,230,.1);}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;height:70px;}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--cream);}
+.logo i{width:11px;height:11px;border-radius:50%;background:var(--brass);box-shadow:0 0 14px 2px rgba(214,164,60,.75);}
+.logo span{font-family:Fraunces,serif;font-size:21px;font-weight:600;}
+.topbar .btn{padding:11px 22px;font-size:15px;}
+
+.stage{background:var(--stage);color:var(--cream);position:relative;overflow:hidden;}
+.stage h1,.stage h2,.stage h3{color:var(--cream);}
+.hero{padding:84px 0 92px;}
+.hero::before{content:"";position:absolute;top:-340px;left:50%;transform:translateX(-58%);width:1100px;height:820px;pointer-events:none;background:radial-gradient(ellipse 50% 42% at 50% 50%,rgba(214,164,60,.20),rgba(214,164,60,.07) 45%,transparent 72%);}
+.hero-in{position:relative;z-index:2;}
+.hero-grid{display:grid;gap:56px;grid-template-columns:1fr;align-items:center;}
+@media(min-width:1000px){.hero-grid{grid-template-columns:1.08fr .92fr;gap:64px;}}
+.kicker{display:inline-block;font-size:14.5px;color:var(--brass);border:1px solid rgba(214,164,60,.42);border-radius:999px;padding:7px 17px;margin-bottom:28px;}
+.hero h1{font-size:clamp(2.3rem,4.6vw,3.6rem);max-width:17ch;}
+.hero h1 em{font-style:italic;font-weight:300;color:var(--brass);}
+.lead{margin-top:24px;max-width:52ch;font-size:clamp(1.05rem,1.9vw,1.2rem);color:var(--cream-dim);line-height:1.65;}
+.hero-actions{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px;}
+.fine{margin-top:16px;font-size:14.5px;color:var(--mauve);}
+
+.kit{background:linear-gradient(168deg,var(--stage-2),var(--stage-3));border:1px solid rgba(214,164,60,.3);border-radius:5px;box-shadow:0 34px 70px -26px rgba(0,0,0,.72);overflow:hidden;}
+.kit-top{padding:16px 22px;border-bottom:1px solid rgba(247,241,230,.12);display:flex;justify-content:space-between;align-items:center;}
+.kit-top span{font-family:Fraunces,serif;font-size:1.02rem;}
+.kit-top em{font-style:normal;font-size:12.5px;color:var(--brass);border:1px solid rgba(214,164,60,.45);border-radius:999px;padding:3px 11px;}
+.krow{display:flex;gap:14px;align-items:center;padding:14px 22px;border-bottom:1px solid rgba(247,241,230,.09);}
+.krow:last-child{border-bottom:none;}
+.kn{width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(214,164,60,.5);color:var(--brass);display:flex;align-items:center;justify-content:center;font-family:Fraunces,serif;font-size:.95rem;flex:none;}
+.krow b{display:block;font-weight:500;font-size:.95rem;}
+.krow small{display:block;font-size:13px;color:var(--mauve);}
+
+.house{background:var(--house);padding:92px 0;}
+.house-2{background:var(--house-2);padding:92px 0;}
+.sec-head{max-width:640px;margin-bottom:52px;}
+.sec-head h2{font-size:clamp(1.9rem,3.8vw,2.8rem);}
+.sec-head p{margin-top:18px;color:var(--ink-soft);font-size:1.07rem;}
+
+.pain-list{list-style:none;margin:0 0 36px;padding:0;display:grid;gap:2px;background:rgba(26,18,32,.14);border:1px solid rgba(26,18,32,.14);}
+@media(min-width:720px){.pain-list{grid-template-columns:repeat(2,1fr);}}
+.pain-list li{background:var(--house);padding:22px 26px;font-family:Fraunces,serif;font-size:1.1rem;}
+.pain-close{font-size:1.12rem;color:var(--ink-soft);max-width:60ch;}
+
+.items{display:grid;gap:22px;grid-template-columns:1fr;}
+@media(min-width:760px){.items{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:1000px){.items{grid-template-columns:repeat(3,1fr);}}
+.item{background:var(--house);border:1px solid rgba(26,18,32,.16);border-radius:4px;padding:30px 28px;}
+.item .num{font-family:Fraunces,serif;color:var(--brass);font-size:1rem;margin-bottom:10px;}
+.item h3{font-size:1.2rem;margin-bottom:16px;}
+.item ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+.item li{display:flex;gap:10px;color:var(--ink-soft);font-size:.97rem;line-height:1.5;}
+.tick{width:17px;height:17px;flex:none;margin-top:4px;stroke:var(--brass);fill:none;stroke-width:2.4;}
+
+.two{display:grid;gap:56px;grid-template-columns:1fr;}
+@media(min-width:900px){.two{grid-template-columns:1fr 1fr;gap:72px;}}
+.two h2{font-size:clamp(1.7rem,3.2vw,2.3rem);margin-bottom:26px;}
+.plain{list-style:none;margin:0;padding:0;display:grid;gap:14px;}
+.plain li{display:flex;gap:12px;color:var(--cream-dim);}
+.plain .tick{margin-top:5px;}
+
+.buy{background:var(--stage-2);border-top:1px solid rgba(214,164,60,.28);border-bottom:1px solid rgba(214,164,60,.28);padding:88px 0;text-align:center;}
+.buy-in{max-width:620px;margin:0 auto;}
+.buy h2{font-size:clamp(2rem,4.2vw,3rem);}
+.buy p{margin-top:18px;color:var(--cream-dim);font-size:1.08rem;}
+.price{margin:30px 0 4px;font-family:Fraunces,serif;font-size:3.4rem;font-weight:600;color:var(--brass);line-height:1;}
+.price-note{font-size:14.5px;color:var(--mauve);margin-bottom:30px !important;margin-top:8px !important;}
+
+.faq{border-top:1px solid rgba(26,18,32,.16);}
+.faq details{border-bottom:1px solid rgba(26,18,32,.16);}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-family:Fraunces,serif;font-size:1.15rem;font-weight:600;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq .mark{color:var(--brass);font-size:1.5rem;line-height:1;transition:transform .2s;}
+.faq details[open] .mark{transform:rotate(45deg);}
+.faq .ans{padding:0 0 24px;color:var(--ink-soft);max-width:62ch;}
+
+.foot{background:var(--stage);color:var(--mauve);padding:34px 0;font-size:14.5px;}
+.foot-in{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;}
+.foot a{color:var(--cream-dim);text-decoration:none;}
+.foot a:hover{color:var(--brass);}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="logo" href="#top"><i></i><span>WordPress Care Kit</span></a>
+    <!-- Replace # in every .buy-link with your payment link -->
+    <a class="btn btn-brass buy-link" href="#">Get the kit – $12</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="stage hero">
+    <div class="wrap hero-in">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">For website owners, freelancers and agencies</span>
+          <h1>Everything you need to <em>maintain</em> your WordPress website.</h1>
+          <p class="lead">Keep your site organized with practical maintenance checklists, editable tracking sheets, security reviews, backup records and client reporting templates. One simple toolkit.</p>
+          <div class="hero-actions">
+            <a class="btn btn-brass btn-lg buy-link" href="#">Get the complete toolkit – $12</a>
+            <a class="btn btn-ghost btn-lg" href="#included">See what's inside</a>
+          </div>
+          <p class="fine">Instant download · PDF, Excel and Word files</p>
+        </div>
+        <div class="kit" aria-hidden="true">
+          <div class="kit-top"><span>Inside the kit</span><em>5 resources</em></div>
+          <div class="krow"><span class="kn">1</span><div><b>Maintenance Workbook</b><small>Printable PDF</small></div></div>
+          <div class="krow"><span class="kn">2</span><div><b>Maintenance Tracker</b><small>Editable Excel</small></div></div>
+          <div class="krow"><span class="kn">3</span><div><b>Security &amp; Backup Checklist</b><small>Printable PDF</small></div></div>
+          <div class="krow"><span class="kn">4</span><div><b>Client Maintenance Report</b><small>Editable Word</small></div></div>
+          <div class="krow"><span class="kn">5</span><div><b>Maintenance Planner</b><small>Monthly calendar</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="house">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Are you maintaining your WordPress website properly?</h2>
+        <p>Website maintenance involves more than updating plugins.</p>
+      </div>
+      <ul class="pain-list">
+        <li>Forgetting regular backups?</li>
+        <li>Unsure which plugins need updating?</li>
+        <li>Having difficulty tracking website issues?</li>
+        <li>Managing multiple client websites?</li>
+        <li>Struggling to prepare maintenance reports?</li>
+      </ul>
+      <p class="pain-close">The WordPress Care Kit gives you a structured way to organize these activities.</p>
+    </div>
+  </section>
+
+  <section class="house-2" id="included">
+    <div class="wrap">
+      <div class="sec-head"><h2>What's included?</h2></div>
+      <div class="items">
+        <article class="item">
+          <div class="num">01</div>
+          <h3>WordPress Maintenance Workbook</h3>
+          <ul>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Daily, weekly and monthly checklists</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>WordPress update procedures</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Website performance checks</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Troubleshooting guide</li>
+          </ul>
+        </article>
+        <article class="item">
+          <div class="num">02</div>
+          <h3>Website Maintenance Tracker</h3>
+          <ul>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Website information register</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Plugin and theme update tracking</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Backup history</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Maintenance schedule</li>
+          </ul>
+        </article>
+        <article class="item">
+          <div class="num">03</div>
+          <h3>Security &amp; Backup Checklist</h3>
+          <ul>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Administrator account review</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Security review checklist</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Backup verification</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Recovery planning</li>
+          </ul>
+        </article>
+        <article class="item">
+          <div class="num">04</div>
+          <h3>Client Maintenance Report</h3>
+          <ul>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Work completed</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Updates performed</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Issues discovered</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Recommendations</li>
+          </ul>
+        </article>
+        <article class="item">
+          <div class="num">05</div>
+          <h3>Website Maintenance Planner</h3>
+          <ul>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Monthly maintenance calendar</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Task tracking</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Website health review</li>
+            <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Next maintenance date</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="stage" style="padding:92px 0;">
+    <div class="wrap two">
+      <div>
+        <h2>Who is this toolkit for?</h2>
+        <ul class="plain">
+          <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>WordPress beginners</li>
+          <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Website owners</li>
+          <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>WordPress freelancers</li>
+          <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Web development agencies</li>
+          <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Small business owners</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What will you receive?</h2>
+        <ul class="plain">
+          <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Printable PDF workbook</li>
+          <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Editable Excel spreadsheet</li>
+          <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Editable Word report template</li>
+          <li><svg class="tick" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>Printable security and backup checklist</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="house" id="faq">
+    <div class="wrap narrow">
+      <div class="sec-head"><h2>Frequently asked questions</h2></div>
+      <div class="faq">
+        <details>
+          <summary>Do I need programming knowledge? <span class="mark">+</span></summary>
+          <div class="ans">No. The toolkit is designed around practical maintenance tasks and checklists.</div>
+        </details>
+        <details>
+          <summary>Can freelancers use it for multiple clients? <span class="mark">+</span></summary>
+          <div class="ans">Yes. You can use the tracking templates to organize maintenance activities across client websites, subject to the licence terms.</div>
+        </details>
+        <details>
+          <summary>Will this automatically maintain my website? <span class="mark">+</span></summary>
+          <div class="ans">No. It is a collection of guides, checklists and editable templates. You perform the maintenance activities yourself.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="buy">
+    <div class="wrap buy-in">
+      <h2>Get your WordPress Care Kit today.</h2>
+      <p>Organize your website maintenance with a practical collection of downloadable resources.</p>
+      <div class="price">$12</div>
+      <p class="price-note">Launch price</p>
+      <a class="btn btn-brass btn-lg buy-link" href="#">Buy the WordPress Care Kit</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>Created by Guruom Computers</div>
+    <a href="https://ravindragehlot.com" rel="noopener">ravindragehlot.com</a>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq details').forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(!d.open) return;
+      document.querySelectorAll('.faq details[open]').forEach(function(o){ if(o !== d) o.open = false; });
+    });
+  });
+</script>
+</body>
+</html>
