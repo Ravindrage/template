@@ -1,5 +1,5 @@
 /*!
- * Guruom Computers – visitor source tracking
+ * ABTECH Computers – visitor source tracking
  * Add to every page just before </body>:  <script src="tracking.js" defer></script>
  *
  * What it does
